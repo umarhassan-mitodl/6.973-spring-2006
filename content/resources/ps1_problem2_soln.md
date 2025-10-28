@@ -4,8 +4,6 @@ description: Supporting MATLAB? file with the solution to Problem Set 1, Problem
 file: /courses/6-973-communication-system-design-spring-2006/06e75ef4c343d3c43f3ee610c81efe32_ps1_problem2_soln.m
 file_size: 5756
 file_type: text/plain
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Assignments
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

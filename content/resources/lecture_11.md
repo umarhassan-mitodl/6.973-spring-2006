@@ -6,8 +6,6 @@ description: Lecture notes on coding, convolutional codes, channel coding, seque
 file: /courses/6-973-communication-system-design-spring-2006/e9dccbc34c08e79585e0d17a03ac30fd_lecture_11.pdf
 file_size: 496433
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Lecture Notes
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

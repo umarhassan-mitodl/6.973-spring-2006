@@ -5,8 +5,6 @@ description: Lecture notes on micro-architectures, behavioral transformations, a
 file: /courses/6-973-communication-system-design-spring-2006/b34c08522c4d384487429e49b79eec53_lecture_6.pdf
 file_size: 1229224
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Lecture Notes
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

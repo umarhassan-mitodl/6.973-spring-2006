@@ -4,8 +4,6 @@ description: Supporting MATLAB? file for Exam 1.
 file: /courses/6-973-communication-system-design-spring-2006/6985bf29ad18dfcf25f86e7e35b7a904_LC_RA.m
 file_size: 1942
 file_type: text/plain
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Exams
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

@@ -4,8 +4,6 @@ description: Lecture notes on Fast Fourier transforms and VLSI architectures.
 file: /courses/6-973-communication-system-design-spring-2006/1460f43d3993b7c956d4bb8ee03d1fb0_lecture_10.pdf
 file_size: 3146546
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Lecture Notes
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

@@ -4,8 +4,6 @@ description: Supporting MATLAB? file for Problem Set 1.
 file: /courses/6-973-communication-system-design-spring-2006/7ea0b852c02ec214bfa606d2fa013948_waterfill_soln.m
 file_size: 2701
 file_type: text/plain
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Assignments
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

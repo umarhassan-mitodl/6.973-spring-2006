@@ -5,8 +5,6 @@ description: Lecture notes on bandlimited communication systems, multi-tone syst
 file: /courses/6-973-communication-system-design-spring-2006/adc29637f94056ac38da8030e9c2ffbd_lecture_3.pdf
 file_size: 957336
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Lecture Notes
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

@@ -4,8 +4,6 @@ description: Problem set on modulation, equalization, and multi-tone.
 file: /courses/6-973-communication-system-design-spring-2006/b83f49fc4f974ca72d4347550b70d776_hw1.pdf
 file_size: 59710
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Assignments
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

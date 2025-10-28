@@ -4,8 +4,6 @@ description: Problem set on the 802.11a behavioral model.
 file: /courses/6-973-communication-system-design-spring-2006/7bfa9192acf6a98e3140f217ffe30cfc_hw2.pdf
 file_size: 27265
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Assignments
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

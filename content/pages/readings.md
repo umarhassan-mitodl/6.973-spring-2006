@@ -2,8 +2,6 @@
 content_type: page
 description: This section provides a list of recommended readings for those interested
   in communication system design.
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Readings
 ocw_type: CourseSection
@@ -93,15 +91,15 @@ Augustsson, Lennart, Jacob Schwartz, and Rishiyur Nikhil. _Bluespec™ Language 
 
 Course readings were also taken from chapters of the _Digital Communication: Signal Processing_ course reader written by John Cioffi at Stanford University.
 
-Chapter 1 - Fundamentals of discrete data transmission ([PDF - 2.4 MB](http://stanford.edu/group/cioffi/ee379a/course_reader/chap1.pdf))
+Chapter 1 - Fundamentals of discrete data transmission ({{% resource_link "ac54e2a6-9db6-437f-9c49-02efbfe236ea" "PDF - 2.4 MB" %}})
 
-Chapter 2 - Passband systems and analysis ([PDF](http://stanford.edu/group/cioffi/ee379a/course_reader/chap2.pdf))
+Chapter 2 - Passband systems and analysis ({{% resource_link "8a96c169-5209-4e6c-987f-1b8b0aefe5f8" "PDF" %}})
 
-Chapter 3 - Equalization ([PDF - 5.5 MB](http://stanford.edu/group/cioffi/ee379a/course_reader/chap3.pdf))
+Chapter 3 - Equalization ({{% resource_link "a45e04a7-b088-4649-94e0-faacaef252dd" "PDF - 5.5 MB" %}})
 
 Chapter 4 - Multi-channel modulation
 
-Chapter 6 - Fundamentals of synchronization ([PDF - 1.0 MB](http://stanford.edu/group/cioffi/ee379a/course_reader/chap6.pdf))
+Chapter 6 - Fundamentals of synchronization ({{% resource_link "14ef79e9-0d7f-4cfe-a9d8-4fa1e2e4add6" "PDF - 1.0 MB" %}})
 
 Chapter 8 - Fundamental limits of coding and sequences
 

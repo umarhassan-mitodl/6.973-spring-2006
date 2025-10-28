@@ -4,8 +4,6 @@ description: Solutions to Problem Set 1.
 file: /courses/6-973-communication-system-design-spring-2006/fdf741e8588c4c02bc1c1c060e857015_hw1_soln.pdf
 file_size: 365517
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Assignments
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/
